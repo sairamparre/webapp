@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Multi-Cloud Deployment Platform</h1>
+
+    <h2>Dashboard</h2>
+
+    <div class="card">
+
+        <p>
+            Application Status:
+            <strong>Running</strong>
+        </p>
+
+        <p>
+            Deployment:
+            AWS + Azure
+        </p>
+
+        <p>
+            Container:
+            Docker
+        </p>
+
+        <p>
+            Infrastructure:
+            Terraform
+        </p>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}">
+</script>
+
+</body>
+</html>
